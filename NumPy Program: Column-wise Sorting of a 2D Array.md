@@ -12,8 +12,27 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 5. **Display Output**: Print the original array and the column-wise sorted array.
 
 ## 🧾 Program
+```
+import numpy as np 
+
+a=np.array(eval(input())) 
+
+print("Given array") 
+
+print(end=" ") 
+
+print(a) 
+
+print() 
+
+print(np.sort(a,axis=0))
+
+```
 Add code here
 
 ## Output
+<img width="715" height="302" alt="image" src="https://github.com/user-attachments/assets/29e1b49f-a71d-41d4-ac3b-de7b011c6ac2" />
+
 
 ## Result
+it is sucessfully verified
